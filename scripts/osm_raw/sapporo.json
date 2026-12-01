@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-01T09:57:05Z",
+    "timestamp_osm_base": "2026-12-01T20:14:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1375,7 +1375,15 @@
       "lat": 43.0723727,
       "lon": 141.3647392,
       "tags": {
-        "amenity": "toilets"
+        "access": "yes",
+        "amenity": "toilets",
+        "changing_table": "no",
+        "fee": "no",
+        "female": "yes",
+        "male": "yes",
+        "portable": "no",
+        "toilets:handwashing": "no",
+        "wheelchair": "yes"
       }
     },
     {
@@ -3450,6 +3458,30 @@
       }
     },
     {
+      "type": "node",
+      "id": 14429887685,
+      "lat": 43.0607136,
+      "lon": 141.3536399,
+      "tags": {
+        "access": "yes",
+        "addr:floor": "-1",
+        "amenity": "toilets",
+        "level": "-1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14429887686,
+      "lat": 43.0610046,
+      "lon": 141.3553606,
+      "tags": {
+        "access": "yes",
+        "addr:floor": "-1",
+        "amenity": "toilets",
+        "level": "-1"
+      }
+    },
+    {
       "type": "way",
       "id": 129481135,
       "center": {
@@ -4267,6 +4299,10 @@
         "access": "yes",
         "amenity": "toilets",
         "building": "yes",
+        "building:levels": "1",
+        "changing_table": "no",
+        "fee": "no",
+        "toilets:disposal": "flush",
         "wheelchair": "yes"
       }
     },

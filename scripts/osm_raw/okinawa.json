@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-01T10:15:20Z",
+    "timestamp_osm_base": "2026-12-01T20:31:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1168,6 +1168,75 @@
       "tags": {
         "amenity": "toilets",
         "indoor": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14382597567,
+      "lat": 26.217039,
+      "lon": 127.7188799,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14422590528,
+      "lat": 26.2518664,
+      "lon": 127.7661603,
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "indoor": "yes",
+        "level": "0"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14423422096,
+      "lat": 26.2496484,
+      "lon": 127.7612985,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14425304602,
+      "lat": 26.1893472,
+      "lon": 127.8165499,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14435092542,
+      "lat": 26.1791513,
+      "lon": 127.826812,
+      "tags": {
+        "amenity": "toilets",
+        "opening_hours": "Mo-Su 08:00-17:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14435112243,
+      "lat": 26.1791513,
+      "lon": 127.826812,
+      "tags": {
+        "amenity": "toilets",
+        "opening_hours": "Mo-Su 08:00-17:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14435116201,
+      "lat": 26.1791513,
+      "lon": 127.826812,
+      "tags": {
+        "amenity": "toilets",
+        "opening_hours": "Mo-Su 08:00-17:30"
       }
     },
     {
@@ -2449,11 +2518,12 @@
       "type": "way",
       "id": 1041623747,
       "center": {
-        "lat": 26.2173778,
-        "lon": 127.7199547
+        "lat": 26.2173662,
+        "lon": 127.7199468
       },
       "nodes": [
         9589448562,
+        14382597465,
         9589448553,
         9589448597,
         9589448584,
