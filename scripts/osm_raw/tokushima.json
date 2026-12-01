@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-10-01T09:43:54Z",
+    "timestamp_osm_base": "2026-12-01T20:26:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -58,8 +58,8 @@
     {
       "type": "node",
       "id": 2982746818,
-      "lat": 34.0685966,
-      "lon": 134.5501992,
+      "lat": 34.0685709,
+      "lon": 134.5501898,
       "tags": {
         "amenity": "toilets",
         "source": "Bing"
@@ -107,15 +107,6 @@
       "tags": {
         "amenity": "toilets",
         "source": "Bing; survey"
-      }
-    },
-    {
-      "type": "node",
-      "id": 5948471386,
-      "lat": 34.069289,
-      "lon": 134.5509403,
-      "tags": {
-        "amenity": "toilets"
       }
     },
     {
@@ -219,7 +210,7 @@
       "lon": 134.5450026,
       "tags": {
         "amenity": "toilets",
-        "name": "阿波おどり会館1Fトイレ"
+        "level": "0"
       }
     },
     {
@@ -900,6 +891,28 @@
         "female": "yes",
         "male": "yes",
         "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1576963245,
+      "center": {
+        "lat": 34.1616983,
+        "lon": 134.536628
+      },
+      "nodes": [
+        14361443306,
+        14361443305,
+        14361443304,
+        14361443303,
+        14361443306
+      ],
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "building": "yes",
+        "toilets:disposal": "flush",
+        "toilets:position": "seated"
       }
     }
   ]

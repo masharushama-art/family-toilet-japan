@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-01T10:02:05Z",
+    "timestamp_osm_base": "2026-12-01T20:19:58Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -473,6 +473,24 @@
       }
     },
     {
+      "type": "node",
+      "id": 14397969510,
+      "lat": 37.8449936,
+      "lon": 139.0826467,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14435528720,
+      "lat": 37.8620357,
+      "lon": 139.1081102,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
       "type": "way",
       "id": 329821981,
       "center": {
@@ -602,6 +620,29 @@
         "amenity": "toilets",
         "fee": "no",
         "female": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 422924612,
+      "center": {
+        "lat": 37.9220625,
+        "lon": 139.0534643
+      },
+      "nodes": [
+        4226465059,
+        4226465060,
+        4226465061,
+        4226465062,
+        4226465063,
+        4226465064,
+        4226465065,
+        4226465066,
+        4226465059
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
       }
     },
     {

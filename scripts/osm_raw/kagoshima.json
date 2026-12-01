@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-01T10:14:18Z",
+    "timestamp_osm_base": "2026-12-01T20:30:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -640,6 +640,21 @@
       }
     },
     {
+      "type": "node",
+      "id": 14396005364,
+      "lat": 31.5855337,
+      "lon": 130.5669147,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "fee": "no",
+        "level": "0",
+        "toilets:disposal": "flush",
+        "unisex": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
       "type": "way",
       "id": 117143314,
       "center": {
@@ -1144,6 +1159,7 @@
         6867566524
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1170,6 +1186,7 @@
         6869426152
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1228,6 +1245,7 @@
         6874508067
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1253,6 +1271,7 @@
         8321688902
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1304,6 +1323,7 @@
         8321688910
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1329,6 +1349,7 @@
         8321689079
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
@@ -1517,6 +1538,7 @@
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",
+        "changing_table": "no",
         "fee": "no",
         "operator": "鹿児島地域振興局",
         "roof:orientation": "across",
@@ -1792,6 +1814,7 @@
         12797269492
       ],
       "tags": {
+        "access": "yes",
         "amenity": "toilets",
         "building": "toilets",
         "building:levels": "1",

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-01",
-  "total": 16409,
+  "generated": "2026-12-01",
+  "total": 16438,
   "cities": 48,
-  "changing_table_true": 1148,
-  "wheelchair_true": 3208,
-  "free_true": 13732,
+  "changing_table_true": 1149,
+  "wheelchair_true": 3210,
+  "free_true": 13761,
   "by_source": {
     "opendata_nagoya": 859,
     "opendata_osaka": 126,
     "opendata_tokyo": 1668,
-    "osm": 13756
+    "osm": 13785
   }
 }

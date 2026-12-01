@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-10-01T09:39:51Z",
+    "timestamp_osm_base": "2026-12-01T20:19:58Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -215,6 +215,15 @@
         "toilets:disposal": "flush",
         "toilets:handwashing": "yes",
         "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14369979401,
+      "lat": 36.3746935,
+      "lon": 140.4567173,
+      "tags": {
+        "amenity": "toilets"
       }
     },
     {
@@ -626,6 +635,156 @@
       "tags": {
         "amenity": "toilets",
         "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617357,
+      "center": {
+        "lat": 36.4565472,
+        "lon": 140.540593
+      },
+      "nodes": [
+        14298603746,
+        14298603747,
+        14298603748,
+        14298603749,
+        14298603746
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "yes",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617358,
+      "center": {
+        "lat": 36.4548525,
+        "lon": 140.537368
+      },
+      "nodes": [
+        14298603750,
+        14298603751,
+        14298603752,
+        14298603753,
+        14298603754,
+        14298603755,
+        14298603750
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617359,
+      "center": {
+        "lat": 36.4583873,
+        "lon": 140.5408835
+      },
+      "nodes": [
+        14298603756,
+        14298603757,
+        14298603758,
+        14298603759,
+        14298603756
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617360,
+      "center": {
+        "lat": 36.4581447,
+        "lon": 140.5431938
+      },
+      "nodes": [
+        14298603760,
+        14298603761,
+        14298603762,
+        14298603763,
+        14298603764,
+        14298603760
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617363,
+      "center": {
+        "lat": 36.4565784,
+        "lon": 140.5459983
+      },
+      "nodes": [
+        14298603783,
+        14298603784,
+        14298603785,
+        14298603786,
+        14298603783
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569617364,
+      "center": {
+        "lat": 36.4576537,
+        "lon": 140.5442643
+      },
+      "nodes": [
+        14298603787,
+        14298603788,
+        14298603789,
+        14298603790,
+        14298603787
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush"
       }
     }
   ]

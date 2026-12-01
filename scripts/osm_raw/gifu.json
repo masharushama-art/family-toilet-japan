@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-01T10:06:10Z",
+    "timestamp_osm_base": "2026-12-01T20:22:00Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -418,6 +418,33 @@
       }
     },
     {
+      "type": "node",
+      "id": 14359363893,
+      "lat": 35.3702186,
+      "lon": 136.7316466,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14359402203,
+      "lat": 35.3957115,
+      "lon": 136.6605901,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14359447476,
+      "lat": 35.4269865,
+      "lon": 136.7832712,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
       "type": "way",
       "id": 363719557,
       "center": {
@@ -539,6 +566,28 @@
       "tags": {
         "amenity": "toilets",
         "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582763872,
+      "center": {
+        "lat": 35.3673011,
+        "lon": 136.6875763
+      },
+      "nodes": [
+        5572602802,
+        5572602803,
+        5572602804,
+        5572602801,
+        5572602802
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "public",
+        "ele": "7.8",
+        "height": "10.6",
+        "source": "MLIT_PLATEAU bldg_708ec5a4-c5bb-45fc-8d4f-4a57917f5182"
       }
     },
     {
@@ -793,6 +842,77 @@
       "tags": {
         "amenity": "toilets",
         "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1470449461,
+      "center": {
+        "lat": 35.3647029,
+        "lon": 136.6868669
+      },
+      "nodes": [
+        13485364393,
+        13485364396,
+        13485364395,
+        13485364394,
+        13485364393
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "public",
+        "ele": "9",
+        "height": "3.2",
+        "source": "MLIT_PLATEAU bldg_d55e86f1-d827-4110-8c84-3438266f1a07"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1489327459,
+      "center": {
+        "lat": 35.3689309,
+        "lon": 136.7310491
+      },
+      "nodes": [
+        13651334335,
+        13651334339,
+        13651334338,
+        13651334337,
+        13651334336,
+        13651334335
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes",
+        "ele": "10.5",
+        "height": "4.5",
+        "source": "MLIT_PLATEAU bldg_801c4330-90d7-4e1e-8ac9-b35ac7e75749"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1493321592,
+      "center": {
+        "lat": 35.4217341,
+        "lon": 136.7677089
+      },
+      "nodes": [
+        13683956888,
+        13683956895,
+        13683956894,
+        13683956893,
+        13683956892,
+        13683956891,
+        13683956890,
+        13683956889,
+        13683956888
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "public",
+        "ele": "116.8",
+        "height": "5.5",
+        "source": "MLIT_PLATEAU bldg_a6abe982-5fc8-4115-b4d5-bdf976640dae"
       }
     },
     {
